@@ -1,4 +1,41 @@
+# Cấu hình riêng và thông tin nhạy cảm
+.env
+.env.*
+!.env.example
 config.local.php
+*.pem
+*.key
+*.p12
+*.pfx
+auth.json
+
+# Log, cache và file tạm
 *.log
+*.tmp
+*.bak
+*.swp
+~$*
+/cache/
+/tmp/
+/sessions/
+
+# Thư viện cài đặt
+/vendor/
+/node_modules/
+
+# File nén và bản sao lưu database
+*.rar
+*.zip
+*.7z
+/database/backup/
+
+# Kết quả benchmark xuất từ trình duyệt
+chude13-benchmark*.csv
+chude13-benchmark*.json
+
+# IDE và hệ điều hành
 .idea/
 .vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
